@@ -1,0 +1,30 @@
+.list{
+  margin-left: 20rem;
+  padding: 20px
+
+}
+
+table {
+  width: 70%;
+  border-collapse: collapse; 
+}
+
+th, td {
+  padding: 10px 20px; 
+  text-align: center;
+}
+
+
+td img {
+  margin-right: 10px; 
+}
+
+.candidate_h1{
+  width: 111.05%;
+  margin-top: -1.20rem;
+  margin-left: -10rem;
+  background-color: rgb(11, 11, 11);
+  color: antiquewhite;
+  padding: 10px 20px;
+  padding-right: 30px;
+}
